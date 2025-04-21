@@ -1,24 +1,26 @@
-# README
+# calendar_app
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## Overview
+`calendar_app` is an API-only Rails application that provides an iCalendar (.ics) export of all events stored in its database.
 
-Things you may want to cover:
+This project implements the “Building a system to export iCalendar feeds for calendar events” pattern in a simple, pragmatic, and “vanilla Rails” way, in line with 37signals’ principles of clean code and minimal complexity.
 
-* Ruby version
+## Technologies
+- Ruby on Rails (API-only mode)
+- PostgreSQL
+- Minitest (built‑in) for testing
+- `icalendar` gem for generating standard .ics files
 
-* System dependencies
+## Installation
 
-* Configuration
+```bash
+# Clone the repository
+git clone https://github.com/your-username/calendar_app.git
+cd calendar_app
 
-* Database creation
+# Install dependencies
+bundle install
 
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+# Set up the database
+rails db:setup
+rails db:migrate
